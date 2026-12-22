@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Audio datasets and generated databases
+/data/
+*.mp3
+*.wav
+*.flac
+*.pkl
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store

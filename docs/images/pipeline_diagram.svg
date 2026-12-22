@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 275" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <style>
+      .box{fill:#eef3f8;stroke:#2471a3;stroke-width:1.4}
+      .io{fill:#fff;stroke:#666;stroke-width:1.2;stroke-dasharray:4 3}
+      .key{fill:#fdf2e9;stroke:#c0592b;stroke-width:1.4}
+      .t{text-anchor:middle;fill:#1b1b1b}
+      .s{text-anchor:middle;fill:#555;font-size:11px}
+      .l{stroke:#444;stroke-width:1.4;fill:none;marker-end:url(#a)}
+      .lab{fill:#555;font-size:11px;font-style:italic}
+    </style>
+  </defs>
+
+  <rect width="900" height="275" fill="#fff"/>
+
+  <!-- shared front end -->
+  <rect class="io" x="10" y="95" width="95" height="56" rx="6"/>
+  <text class="t" x="57" y="118">Audio</text>
+  <text class="s" x="57" y="136">song or query</text>
+
+  <rect class="box" x="135" y="95" width="120" height="56" rx="6"/>
+  <text class="t" x="195" y="113">1–2. Frames +</text>
+  <text class="t" x="195" y="129">Hann + FFT</text>
+  <text class="s" x="195" y="145">Θ((N/h)·w log w)</text>
+
+  <rect class="box" x="285" y="95" width="115" height="56" rx="6"/>
+  <text class="t" x="342" y="118">Spectrogram</text>
+  <text class="s" x="342" y="136">B × M magnitudes</text>
+
+  <rect class="box" x="430" y="95" width="115" height="56" rx="6"/>
+  <text class="t" x="487" y="113">3. Peak</text>
+  <text class="t" x="487" y="129">picking</text>
+  <text class="s" x="487" y="145">2-D local maxima</text>
+
+  <rect class="box" x="575" y="95" width="120" height="56" rx="6"/>
+  <text class="t" x="635" y="113">4. Peak-pair</text>
+  <text class="t" x="635" y="129">hashes</text>
+  <text class="s" x="635" y="145">(f₁, f₂, Δt) @ t₁</text>
+
+  <line class="l" x1="105" y1="123" x2="133" y2="123"/>
+  <line class="l" x1="255" y1="123" x2="283" y2="123"/>
+  <line class="l" x1="400" y1="123" x2="428" y2="123"/>
+  <line class="l" x1="545" y1="123" x2="573" y2="123"/>
+
+  <!-- reference branch -->
+  <rect class="box" x="735" y="20" width="150" height="56" rx="6"/>
+  <text class="t" x="810" y="42">Inverted index</text>
+  <text class="s" x="810" y="60">hash → [(song, t)]</text>
+  <path class="l" d="M695,112 C715,112 715,48 733,48"/>
+  <text class="lab" x="708" y="72" text-anchor="end">songs (index)</text>
+
+  <!-- query branch -->
+  <rect class="key" x="735" y="170" width="150" height="56" rx="6"/>
+  <text class="t" x="810" y="190">5. Offset voting</text>
+  <text class="s" x="810" y="208">votes[(song, t_s − t_q)]</text>
+  <path class="l" d="M695,134 C715,134 715,198 733,198"/>
+  <text class="lab" x="708" y="182" text-anchor="end">query (search)</text>
+  <line class="l" x1="810" y1="76" x2="810" y2="168"/>
+  <text class="lab" x="816" y="133">lookup</text>
+
+  <line class="l" x1="810" y1="226" x2="810" y2="246"/>
+  <text class="t" x="810" y="264" font-weight="bold">song + start time + score</text>
+</svg>

@@ -1,0 +1,4 @@
+fan_out,num_songs,audio_minutes,total_peaks,unique_hashes,total_entries,entries_per_audio_second,avg_entries_per_hash,pickle_mb,build_seconds
+3,300,149.94,524344,1069157,1568955,174.4,1.467,27.66,3.228
+5,300,149.94,524344,1769363,2613269,290.48,1.477,45.99,5.07
+10,300,149.94,524344,3555429,5216515,579.85,1.467,92.12,10.289

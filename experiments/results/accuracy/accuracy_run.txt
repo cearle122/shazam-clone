@@ -1,0 +1,12 @@
+Accuracy experiment configuration
+data_dir: data\fma_small
+songs_used: 300
+songs_skipped: 0
+sample_rate: 22050
+fft_backend: numpy
+durations_seconds: (2, 5, 10)
+snr_levels_db: (None, 10, 0, -5) (None means clean)
+queries_per_condition: 200
+matching_modes: raw, offset
+fingerprint_mode: pair
+random_seed: 0

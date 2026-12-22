@@ -1,0 +1,7 @@
+FFT benchmark configuration
+sizes: 2^4 .. 2^14
+naive_dft_max_size: 2^11
+signal: standard normal real + imaginary parts
+reference: numpy.fft.fft
+python: 3.14.3, numpy: 2.5.5
+random_seed: 0

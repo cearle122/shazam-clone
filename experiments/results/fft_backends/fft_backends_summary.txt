@@ -1,0 +1,13 @@
+FFT backend comparison
+tracks: 10
+audio_seconds: 299.9
+spectrogram_seconds_custom: 46.65
+spectrogram_seconds_numpy: 0.29
+max_rel_spectrogram_diff: 3.472e-16
+tracks_with_identical_peaks: 10/10
+tracks_with_identical_hashes: 10/10
+queries: 40 (5 s clips, SNR [10.0, 0.0] dB)
+custom_correct: 37/40
+numpy_correct: 37/40
+identical_match_results: 40/40
+random_seed: 0

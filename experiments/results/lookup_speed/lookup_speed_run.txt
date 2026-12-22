@@ -1,0 +1,10 @@
+Lookup-speed experiment configuration
+data_dir: data\fma_small
+songs_available: 300
+database_sizes: [10, 25, 50, 100, 200, 300]
+query_song_count: 10
+num_queries: 50
+clip_seconds: 5.0
+repeats_per_query: 5
+fft_backend: numpy
+random_seed: 0
